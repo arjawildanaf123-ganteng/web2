@@ -1,0 +1,21 @@
+/* Penyesuaian tema: teal + indigo (dibedakan dari tema biru bawaan) */
+.welcome-banner {
+    background: linear-gradient(120deg, #20c997 0%, #17a2b8 50%, #6610f2 100%);
+    color: #fff;
+    border-radius: .6rem;
+    box-shadow: 0 6px 18px rgba(23, 162, 184, .35);
+}
+.badge-teal { background-color: #20c997; color: #fff; }
+.badge-indigo { background-color: #6610f2; color: #fff; }
+.text-teal { color: #20c997 !important; }
+.btn-teal { background-color: #20c997; border-color: #20c997; color: #fff; }
+.btn-teal:hover { background-color: #1ba87e; color: #fff; }
+.btn-outline-teal { color: #20c997; border-color: #20c997; }
+.btn-outline-teal:hover { background-color: #20c997; color: #fff; }
+.card-teal.card-outline { border-top-color: #20c997; }
+.card-indigo.card-outline { border-top-color: #6610f2; }
+.nav-pills .nav-link.active { background-color: #20c997; }
+.sidebar-dark-teal .nav-sidebar > .nav-item > .nav-link.active {
+    background-color: #20c997;
+    color: #fff;
+}
